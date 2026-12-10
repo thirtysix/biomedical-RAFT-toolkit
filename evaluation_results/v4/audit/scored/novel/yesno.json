@@ -1,0 +1,44 @@
+{
+ "n": 787,
+ "gold": {
+  "yes": 738,
+  "no": 49,
+  "maybe": 0
+ },
+ "base": {
+  "balanced_yes_no": 56.1,
+  "ci": [
+   50.4,
+   62.7
+  ],
+  "balanced_3class": 56.1,
+  "recall": {
+   "yes": 87.7,
+   "no": 24.5
+  },
+  "stated": {
+   "yes": 672,
+   "no": 42,
+   "maybe": 0,
+   "null": 73
+  }
+ },
+ "v4": {
+  "balanced_yes_no": 93.8,
+  "ci": [
+   89.3,
+   97.7
+  ],
+  "balanced_3class": 93.8,
+  "recall": {
+   "yes": 97.8,
+   "no": 89.8
+  },
+  "stated": {
+   "yes": 726,
+   "no": 56,
+   "maybe": 0,
+   "null": 5
+  }
+ }
+}

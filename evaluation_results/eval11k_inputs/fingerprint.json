@@ -1,0 +1,12 @@
+{
+ "test_arrow_md5": "b15322bdf0d2771b081c3884a6e58560",
+ "test_prompts_md5": "faf591cb691a53e51ac9103a6c30cf7c",
+ "subset1k_idx_md5": "4ecf71ca5913ba465f706056fdd0fc5f",
+ "n_test": 10895,
+ "subset_counts": {
+  "False|bioasq": 6,
+  "False|pubmedqa": 194,
+  "True|bioasq": 21,
+  "True|pubmedqa": 779
+ }
+}

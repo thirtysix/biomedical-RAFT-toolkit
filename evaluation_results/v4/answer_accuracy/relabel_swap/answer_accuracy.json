@@ -1,0 +1,239 @@
+{
+ "post_hoc": true,
+ "pred_dir": "evaluation_results/v4/raw/relabel_swap",
+ "results": {
+  "base": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9148665819567979,
+    "accuracy": 0.8627700127064803,
+    "accuracy_when_stated": 0.9430555555555555,
+    "recall_yes": 0.8970189701897019,
+    "recall_no": 0.3469387755102041,
+    "balanced_accuracy": 0.621978872849953,
+    "balanced_accuracy_ci": [
+     0.5547016791211244,
+     0.6900149652260308
+    ],
+    "said_yes": 0.8640406607369758,
+    "said_no": 0.05082592121982211,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.875,
+    "accuracy_when_stated": 0.875,
+    "recall_yes": 1.0,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.75,
+    "balanced_accuracy_ci": [
+     0.5,
+     1.0
+    ],
+    "said_yes": 0.875,
+    "said_no": 0.125,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9139922978177151,
+    "accuracy": 0.8626444159178434,
+    "accuracy_when_stated": 0.9438202247191011,
+    "recall_yes": 0.8961748633879781,
+    "recall_no": 0.3404255319148936,
+    "balanced_accuracy": 0.6183001976514358,
+    "balanced_accuracy_ci": [
+     0.5530671858591146,
+     0.6866161930348172
+    ],
+    "said_yes": 0.8639281129653402,
+    "said_no": 0.05006418485237484,
+    "said_maybe": 0.0
+   }
+  },
+  "v3": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.0038119440914866584,
+    "accuracy": 0.0038119440914866584,
+    "accuracy_when_stated": 1.0,
+    "recall_yes": 0.0040650406504065045,
+    "recall_no": 0.0,
+    "balanced_accuracy": 0.0020325203252032522,
+    "balanced_accuracy_ci": [
+     0.0,
+     0.004729889734118422
+    ],
+    "said_yes": 0.0038119440914866584,
+    "said_no": 0.0,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 0.125,
+    "accuracy": 0.125,
+    "accuracy_when_stated": 1.0,
+    "recall_yes": 0.16666666666666666,
+    "recall_no": 0.0,
+    "balanced_accuracy": 0.08333333333333333,
+    "balanced_accuracy_ci": [
+     0.0,
+     0.25
+    ],
+    "said_yes": 0.125,
+    "said_no": 0.0,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.0025673940949935813,
+    "accuracy": 0.0025673940949935813,
+    "accuracy_when_stated": 1.0,
+    "recall_yes": 0.00273224043715847,
+    "recall_no": 0.0,
+    "balanced_accuracy": 0.001366120218579235,
+    "balanced_accuracy_ci": [
+     0.0,
+     0.003424774977920589
+    ],
+    "said_yes": 0.0025673940949935813,
+    "said_no": 0.0,
+    "said_maybe": 0.0
+   }
+  },
+  "v4": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9974587039390089,
+    "accuracy": 0.9695044472681067,
+    "accuracy_when_stated": 0.9719745222929936,
+    "recall_yes": 0.9742547425474255,
+    "recall_no": 0.8979591836734694,
+    "balanced_accuracy": 0.9361069631104475,
+    "balanced_accuracy_ci": [
+     0.8877546620075484,
+     0.9754998129997046
+    ],
+    "said_yes": 0.9199491740787802,
+    "said_no": 0.07750952986022872,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.625,
+    "accuracy_when_stated": 0.625,
+    "recall_yes": 0.6666666666666666,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.5833333333333333,
+    "balanced_accuracy_ci": [
+     0.21428571428571427,
+     0.9285714285714286
+    ],
+    "said_yes": 0.625,
+    "said_no": 0.375,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9974326059050064,
+    "accuracy": 0.9730423620025674,
+    "accuracy_when_stated": 0.9755469755469756,
+    "recall_yes": 0.976775956284153,
+    "recall_no": 0.9148936170212766,
+    "balanced_accuracy": 0.9458347866527148,
+    "balanced_accuracy_ci": [
+     0.8989619648943344,
+     0.9806340228515911
+    ],
+    "said_yes": 0.9229781771501926,
+    "said_no": 0.07445442875481387,
+    "said_maybe": 0.0
+   }
+  }
+ },
+ "unstated_examples": {
+  "base": [
+   {
+    "idx": 50,
+    "response": "The provided document [D2] discusses the expression of bone morphogenetic protein (BMP) receptors in asthmatic airways. It reports that compared with nonasthmatic controls, there was a significant down-regulation of ALK-2 (P = 0.001), ALK-6 (P = 0.0009), and BMPRII (P = 0.009) expression in asthma. "
+   },
+   {
+    "idx": 68,
+    "response": "The provided documents do not provide a clear answer to whether brain energy metabolism is *increased* by chronic administration of bupropion. \n\nWhile [D4] reports that chronic administration of bupropion led to increased activity of succinate dehydrogenase (SDH) in the prefrontal cortex and cerebel"
+   },
+   {
+    "idx": 453,
+    "response": "Pravastatin does not affect insulin sensitivity or adipocytokines levels in healthy nondiabetic patients. \n\nIn the study by D2, pravastatin treatment decreased total cholesterol, low-density lipoprotein cholesterol, and triglycerides but did not affect glucose and insulin levels, the Quantitative In"
+   },
+   {
+    "idx": 478,
+    "response": "Androgen receptor (AR) status is not highly conserved during tumor progression of breast cancer. The provided document [D2] indicates that while AR positivity is common in both primary tumors and metastases\u201487% in primary tumors and 86.1% in metastases\u2014there are notable discrepancies. Specifically, "
+   },
+   {
+    "idx": 610,
+    "response": "Head-to-head randomized trials are not *mostly* industry sponsored, nor are they *almost always* favorable to industry sponsors, though the evidence shows a strong association between industry funding and favorable outcomes.\n\nAccording to [D4], industry-sponsored trials were more common in terms of "
+   }
+  ],
+  "v3": [
+   {
+    "idx": 43,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 50,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 61,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 68,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 75,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   }
+  ],
+  "v4": [
+   {
+    "idx": 2426,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 5401,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   }
+  ]
+ }
+}

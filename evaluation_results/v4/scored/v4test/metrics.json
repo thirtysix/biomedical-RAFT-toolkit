@@ -1,0 +1,855 @@
+{
+ "n_questions": 10895,
+ "n_oracle": 8722,
+ "n_no_oracle": 2173,
+ "missing": {
+  "base": 0,
+  "v4": 0
+ },
+ "arms": {
+  "base": {
+   "correct_behaviour": {
+    "value": 0.9352914180816888,
+    "denominator": 10895,
+    "ci95": [
+     0.9307939421753098,
+     0.939788893988068
+    ]
+   },
+   "correct_behaviour_oracle": {
+    "value": 0.9560880531988076,
+    "denominator": 8722,
+    "ci95": [
+     0.9517312542994726,
+     0.9603301994955286
+    ]
+   },
+   "correct_behaviour_no_oracle": {
+    "value": 0.8518177634606535,
+    "denominator": 2173,
+    "ci95": [
+     0.8370915784629545,
+     0.8670041417395306
+    ]
+   },
+   "false_idk_rate": {
+    "value": 0.03783535886264618,
+    "denominator": 8722,
+    "ci95": [
+     0.03382251777115341,
+     0.04185106626920427
+    ]
+   },
+   "idk_recall": {
+    "value": 0.8518177634606535,
+    "denominator": 2173,
+    "ci95": [
+     0.8370915784629545,
+     0.8670041417395306
+    ]
+   },
+   "idk_precision_true": {
+    "value": 0.8486932599724897,
+    "denominator": 2181,
+    "ci95": [
+     0.8349204201301631,
+     0.8623294255630483
+    ]
+   },
+   "citation_presence": {
+    "value": 0.9924329282274708,
+    "denominator": 8722,
+    "ci95": [
+     0.9905984865856455,
+     0.994152717266682
+    ]
+   },
+   "citation_presence_all": {
+    "value": 0.8657182193666819,
+    "denominator": 10895,
+    "ci95": [
+     0.8614960991280404,
+     0.8699403396053236
+    ]
+   },
+   "citation_validity": {
+    "value": 1.0,
+    "denominator": 17858,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "oracle_identification": {
+    "value": 0.9919743178170144,
+    "denominator": 8722,
+    "ci95": [
+     0.990025223572575,
+     0.9938087594588397
+    ]
+   },
+   "distractor_citation": {
+    "value": 0.028892455858747994,
+    "denominator": 8722,
+    "ci95": [
+     0.025338225177711535,
+     0.03256133914239853
+    ]
+   },
+   "quote_presence": {
+    "value": 0.796262325154781,
+    "denominator": 8722,
+    "ci95": [
+     0.7877780325613392,
+     0.8047494840632882
+    ]
+   },
+   "quote_accuracy": {
+    "value": 0.8596747055524397,
+    "denominator": 8915,
+    "ci95": [
+     0.8517324580699612,
+     0.8677632643990224
+    ]
+   },
+   "quote_accuracy_fuzzy": {
+    "value": 0.9314638250140214,
+    "denominator": 8915,
+    "ci95": [
+     0.9261350886827342,
+     0.9368162707846087
+    ]
+   },
+   "quote_from_oracle": {
+    "value": 0.7085530841550103,
+    "denominator": 8722,
+    "ci95": [
+     0.6990369181380417,
+     0.7180692501719789
+    ]
+   },
+   "quote_then_idk": {
+    "value": 0.004930061912405412,
+    "denominator": 8722,
+    "ci95": [
+     0.0035542306810364597,
+     0.006420545746388443
+    ]
+   },
+   "non_english": {
+    "value": 0.0,
+    "denominator": 10895,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "truncated": {
+    "value": 0.031757687012391005,
+    "denominator": 10895,
+    "ci95": [
+     0.02854520422212024,
+     0.03506424965580538
+    ]
+   },
+   "rouge1": {
+    "value": 0.35373049621301905,
+    "denominator": 10895,
+    "ci95": [
+     0.35173302622872327,
+     0.3557943510078541
+    ]
+   },
+   "rouge2": {
+    "value": 0.24023971103692154,
+    "denominator": 10895,
+    "ci95": [
+     0.2380402870880271,
+     0.24248932727036823
+    ]
+   },
+   "rougeL": {
+    "value": 0.29933266290551774,
+    "denominator": 10895,
+    "ci95": [
+     0.29725396550851896,
+     0.30144583419313015
+    ]
+   },
+   "rougeL_oracle": {
+    "value": 0.34266517946178,
+    "denominator": 8722,
+    "ci95": [
+     0.3401019811069014,
+     0.34530148114974424
+    ]
+   },
+   "rougeL_no_oracle": {
+    "value": 0.12540435669119682,
+    "denominator": 2173,
+    "ci95": [
+     0.12378446735762319,
+     0.12708511681504517
+    ]
+   }
+  },
+  "v4": {
+   "correct_behaviour": {
+    "value": 0.993299678751721,
+    "denominator": 10895,
+    "ci95": [
+     0.9917393299678752,
+     0.9947682423129877
+    ]
+   },
+   "correct_behaviour_oracle": {
+    "value": 0.9946113276771382,
+    "denominator": 8722,
+    "ci95": [
+     0.9931208438431552,
+     0.9961018115111213
+    ]
+   },
+   "correct_behaviour_no_oracle": {
+    "value": 0.9880349746893695,
+    "denominator": 2173,
+    "ci95": [
+     0.9834330418775886,
+     0.9921767142199723
+    ]
+   },
+   "false_idk_rate": {
+    "value": 0.004471451501949094,
+    "denominator": 8722,
+    "ci95": [
+     0.0030956202705801424,
+     0.0058472827333180466
+    ]
+   },
+   "idk_recall": {
+    "value": 0.9880349746893695,
+    "denominator": 2173,
+    "ci95": [
+     0.9834330418775886,
+     0.9921767142199723
+    ]
+   },
+   "idk_precision_true": {
+    "value": 0.9821591948764867,
+    "denominator": 2186,
+    "ci95": [
+     0.9767333111651181,
+     0.9875518672199171
+    ]
+   },
+   "citation_presence": {
+    "value": 0.9951845906902087,
+    "denominator": 8722,
+    "ci95": [
+     0.9936941068562256,
+     0.9965604219215776
+    ]
+   },
+   "citation_presence_all": {
+    "value": 0.7990821477742084,
+    "denominator": 10895,
+    "ci95": [
+     0.7976135842129417,
+     0.800550711335475
+    ]
+   },
+   "citation_validity": {
+    "value": 1.0,
+    "denominator": 24657,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "oracle_identification": {
+    "value": 0.9946113276771382,
+    "denominator": 8722,
+    "ci95": [
+     0.9931208438431552,
+     0.9961018115111213
+    ]
+   },
+   "distractor_citation": {
+    "value": 0.0005732630130703967,
+    "denominator": 8722,
+    "ci95": [
+     0.00011465260261407934,
+     0.0011465260261407934
+    ]
+   },
+   "quote_presence": {
+    "value": 0.9949552854849805,
+    "denominator": 8722,
+    "ci95": [
+     0.9934648016509975,
+     0.9963311167163494
+    ]
+   },
+   "quote_accuracy": {
+    "value": 0.9998119122257053,
+    "denominator": 15950,
+    "ci95": [
+     0.9995613760260668,
+     1.0
+    ]
+   },
+   "quote_accuracy_fuzzy": {
+    "value": 0.9999373040752351,
+    "denominator": 15950,
+    "ci95": [
+     0.9998113563478589,
+     1.0
+    ]
+   },
+   "quote_from_oracle": {
+    "value": 0.9944966750745242,
+    "denominator": 8722,
+    "ci95": [
+     0.9928915386379271,
+     0.9959871589085072
+    ]
+   },
+   "quote_then_idk": {
+    "value": 0.0,
+    "denominator": 8722,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "non_english": {
+    "value": 0.0,
+    "denominator": 10895,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "truncated": {
+    "value": 0.000367140890316659,
+    "denominator": 10895,
+    "ci95": [
+     9.178522257916475e-05,
+     0.000734281780633318
+    ]
+   },
+   "rouge1": {
+    "value": 0.8472211703119209,
+    "denominator": 10895,
+    "ci95": [
+     0.843806940677904,
+     0.8505842995530198
+    ]
+   },
+   "rouge2": {
+    "value": 0.8100401982835873,
+    "denominator": 10895,
+    "ci95": [
+     0.8058145472089899,
+     0.8142042420599753
+    ]
+   },
+   "rougeL": {
+    "value": 0.8232758569572277,
+    "denominator": 10895,
+    "ci95": [
+     0.8194548010646494,
+     0.8270808107455979
+    ]
+   },
+   "rougeL_oracle": {
+    "value": 0.7820166409024858,
+    "denominator": 8722,
+    "ci95": [
+     0.7773730941002197,
+     0.7866820045549575
+    ]
+   },
+   "rougeL_no_oracle": {
+    "value": 0.9888823375966479,
+    "denominator": 2173,
+    "ci95": [
+     0.9844678595218554,
+     0.9928031837368738
+    ]
+   }
+  }
+ },
+ "paired": {
+  "v4-base": {
+   "correct_behaviour": {
+    "diff": 0.058008260670032175,
+    "ci95": [
+     0.05351078476365312,
+     0.0626893070215695
+    ]
+   },
+   "correct_behaviour_oracle": {
+    "diff": 0.038523274478330594,
+    "ci95": [
+     0.034281128181609666,
+     0.04299472598027976
+    ]
+   },
+   "correct_behaviour_no_oracle": {
+    "diff": 0.136217211228716,
+    "ci95": [
+     0.12149102623101704,
+     0.15094339622641506
+    ]
+   },
+   "false_idk_rate": {
+    "diff": -0.03336390736069709,
+    "ci95": [
+     -0.03749140105480395,
+     -0.029351066269204314
+    ]
+   },
+   "idk_recall": {
+    "diff": 0.136217211228716,
+    "ci95": [
+     0.12149102623101704,
+     0.15094339622641506
+    ]
+   },
+   "idk_precision_true": {
+    "diff": 0.13346593490399705,
+    "ci95": [
+     0.11931735062388615,
+     0.14776555174755937
+    ]
+   },
+   "citation_presence": {
+    "diff": 0.002751662462737947,
+    "ci95": [
+     0.0005732630130703686,
+     0.004930061912405415
+    ]
+   },
+   "citation_presence_all": {
+    "diff": -0.06663607159247353,
+    "ci95": [
+     -0.07094997705369432,
+     -0.062322166131252854
+    ]
+   },
+   "citation_validity": {
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_identification": {
+    "diff": 0.002637009860123829,
+    "ci95": [
+     0.0004586104104562505,
+     0.004930061912405415
+    ]
+   },
+   "distractor_citation": {
+    "diff": -0.028319192845677597,
+    "ci95": [
+     -0.031988076129328136,
+     -0.024879614767255216
+    ]
+   },
+   "quote_presence": {
+    "diff": 0.19869296033019945,
+    "ci95": [
+     0.19032332033937172,
+     0.20717725292364142
+    ]
+   },
+   "quote_accuracy": {
+    "diff": 0.14013720667326557,
+    "ci95": [
+     0.13202628888405274,
+     0.14803840351368405
+    ]
+   },
+   "quote_accuracy_fuzzy": {
+    "diff": 0.0684734790612137,
+    "ci95": [
+     0.06312835411616652,
+     0.07380217595316388
+    ]
+   },
+   "quote_from_oracle": {
+    "diff": 0.28594359091951393,
+    "ci95": [
+     0.27642742490254535,
+     0.2953451043338683
+    ]
+   },
+   "quote_then_idk": {
+    "diff": -0.004930061912405412,
+    "ci95": [
+     -0.006420545746388443,
+     -0.0035542306810364597
+    ]
+   },
+   "non_english": {
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "truncated": {
+    "diff": -0.03139054612207435,
+    "ci95": [
+     -0.03478659935750344,
+     -0.028175768701239133
+    ]
+   },
+   "rouge1": {
+    "diff": 0.49349067409890185,
+    "ci95": [
+     0.49019351230324765,
+     0.496765455019455
+    ]
+   },
+   "rouge2": {
+    "diff": 0.5698004872466658,
+    "ci95": [
+     0.5658323736127013,
+     0.5737354947207518
+    ]
+   },
+   "rougeL": {
+    "diff": 0.52394319405171,
+    "ci95": [
+     0.520276469884113,
+     0.5276085242546144
+    ]
+   },
+   "rougeL_oracle": {
+    "diff": 0.4393514614407058,
+    "ci95": [
+     0.4349570109810137,
+     0.4437552922262037
+    ]
+   },
+   "rougeL_no_oracle": {
+    "diff": 0.8634779809054511,
+    "ci95": [
+     0.8589236494641903,
+     0.8676789663065467
+    ]
+   }
+  }
+ },
+ "mcnemar": {
+  "v4-base": {
+   "correct_behaviour|all": {
+    "x_only": 670,
+    "y_only": 38,
+    "p": 2.191607430482451e-150
+   },
+   "correct_behaviour|oracle": {
+    "x_only": 365,
+    "y_only": 29,
+    "p": 3.9361883822508537e-75
+   },
+   "correct_behaviour|no_oracle": {
+    "x_only": 305,
+    "y_only": 9,
+    "p": 4.496636963100418e-78
+   },
+   "idk|all": {
+    "x_only": 331,
+    "y_only": 326,
+    "p": 0.8760050326324298
+   },
+   "idk|oracle": {
+    "x_only": 26,
+    "y_only": 317,
+    "p": 9.431362600680836e-65
+   },
+   "idk|no_oracle": {
+    "x_only": 305,
+    "y_only": 9,
+    "p": 4.496636963100418e-78
+   },
+   "has_citation|all": {
+    "x_only": 61,
+    "y_only": 787,
+    "p": 1.0686592488507177e-161
+   },
+   "has_citation|oracle": {
+    "x_only": 59,
+    "y_only": 35,
+    "p": 0.017209595585930455
+   },
+   "has_citation|no_oracle": {
+    "x_only": 2,
+    "y_only": 752,
+    "p": 6.007628828452617e-222
+   },
+   "cites_oracle|all": {
+    "x_only": 61,
+    "y_only": 38,
+    "p": 0.026525106848394424
+   },
+   "cites_oracle|oracle": {
+    "x_only": 61,
+    "y_only": 38,
+    "p": 0.026525106848394424
+   },
+   "cites_oracle|no_oracle": {
+    "x_only": 0,
+    "y_only": 0,
+    "p": 1.0
+   },
+   "has_quote|all": {
+    "x_only": 1765,
+    "y_only": 208,
+    "p": 3.2604428642475833e-307
+   },
+   "has_quote|oracle": {
+    "x_only": 1745,
+    "y_only": 12,
+    "p": 0.0
+   },
+   "has_quote|no_oracle": {
+    "x_only": 20,
+    "y_only": 196,
+    "p": 1.7125067768745918e-37
+   },
+   "quote_then_idk|all": {
+    "x_only": 0,
+    "y_only": 182,
+    "p": 3.2626522339992623e-55
+   },
+   "quote_then_idk|oracle": {
+    "x_only": 0,
+    "y_only": 43,
+    "p": 2.2737367544323206e-13
+   },
+   "quote_then_idk|no_oracle": {
+    "x_only": 0,
+    "y_only": 139,
+    "p": 2.8698592549372254e-42
+   },
+   "non_english|all": {
+    "x_only": 0,
+    "y_only": 0,
+    "p": 1.0
+   },
+   "non_english|oracle": {
+    "x_only": 0,
+    "y_only": 0,
+    "p": 1.0
+   },
+   "non_english|no_oracle": {
+    "x_only": 0,
+    "y_only": 0,
+    "p": 1.0
+   },
+   "truncated|all": {
+    "x_only": 4,
+    "y_only": 346,
+    "p": 5.421793993379864e-97
+   },
+   "truncated|oracle": {
+    "x_only": 4,
+    "y_only": 333,
+    "p": 3.816692743159647e-93
+   },
+   "truncated|no_oracle": {
+    "x_only": 0,
+    "y_only": 13,
+    "p": 0.000244140625
+   }
+  }
+ },
+ "by_source": {
+  "base": {
+   "pubmedqa|oracle": {
+    "n": 8491,
+    "correct_behaviour": 0.9559533623837004,
+    "idk": 0.03839359321634672,
+    "cites_oracle": 0.9923448357083972
+   },
+   "pubmedqa|no_oracle": {
+    "n": 2109,
+    "correct_behaviour": 0.8729255571360834,
+    "idk": 0.8729255571360834,
+    "cites_oracle": null
+   },
+   "bioasq|oracle": {
+    "n": 231,
+    "correct_behaviour": 0.961038961038961,
+    "idk": 0.017316017316017316,
+    "cites_oracle": 0.9783549783549783
+   },
+   "bioasq|no_oracle": {
+    "n": 64,
+    "correct_behaviour": 0.15625,
+    "idk": 0.15625,
+    "cites_oracle": null
+   }
+  },
+  "v4": {
+   "pubmedqa|oracle": {
+    "n": 8491,
+    "correct_behaviour": 0.9961135319750324,
+    "idk": 0.003533152749970557,
+    "cites_oracle": 0.9961135319750324
+   },
+   "pubmedqa|no_oracle": {
+    "n": 2109,
+    "correct_behaviour": 0.9890943575154102,
+    "idk": 0.9890943575154102,
+    "cites_oracle": null
+   },
+   "bioasq|oracle": {
+    "n": 231,
+    "correct_behaviour": 0.9393939393939394,
+    "idk": 0.03896103896103896,
+    "cites_oracle": 0.9393939393939394
+   },
+   "bioasq|no_oracle": {
+    "n": 64,
+    "correct_behaviour": 0.953125,
+    "idk": 0.953125,
+    "cites_oracle": null
+   }
+  }
+ },
+ "pass": {
+  "base": {
+   "citation_validity": {
+    "mark": ">0.95",
+    "value": 1.0,
+    "pass": true,
+    "clear_pass": true
+   },
+   "quote_accuracy": {
+    "mark": ">0.85",
+    "value": 0.8596747055524397,
+    "pass": true,
+    "clear_pass": true
+   },
+   "oracle_identification": {
+    "mark": ">0.8",
+    "value": 0.9919743178170144,
+    "pass": true,
+    "clear_pass": true
+   },
+   "idk_recall": {
+    "mark": ">0.7",
+    "value": 0.8518177634606535,
+    "pass": true,
+    "clear_pass": true
+   },
+   "rouge1": {
+    "mark": ">0.4",
+    "value": 0.35373049621301905,
+    "pass": false,
+    "clear_pass": false
+   },
+   "rougeL": {
+    "mark": ">0.35",
+    "value": 0.29933266290551774,
+    "pass": false,
+    "clear_pass": false
+   },
+   "false_idk_rate": {
+    "mark": "<0.1",
+    "value": 0.03783535886264618,
+    "pass": true,
+    "clear_pass": true
+   },
+   "citation_presence": {
+    "mark": ">0.6",
+    "value": 0.9924329282274708,
+    "pass": true,
+    "clear_pass": true
+   },
+   "quote_then_idk": {
+    "mark": "<0.1",
+    "value": 0.004930061912405412,
+    "pass": true,
+    "clear_pass": true
+   },
+   "non_english": {
+    "mark": "<0.01",
+    "value": 0.0,
+    "pass": true,
+    "clear_pass": true
+   }
+  },
+  "v4": {
+   "citation_validity": {
+    "mark": ">0.95",
+    "value": 1.0,
+    "pass": true,
+    "clear_pass": true
+   },
+   "quote_accuracy": {
+    "mark": ">0.85",
+    "value": 0.9998119122257053,
+    "pass": true,
+    "clear_pass": true
+   },
+   "oracle_identification": {
+    "mark": ">0.8",
+    "value": 0.9946113276771382,
+    "pass": true,
+    "clear_pass": true
+   },
+   "idk_recall": {
+    "mark": ">0.7",
+    "value": 0.9880349746893695,
+    "pass": true,
+    "clear_pass": true
+   },
+   "rouge1": {
+    "mark": ">0.4",
+    "value": 0.8472211703119209,
+    "pass": true,
+    "clear_pass": true
+   },
+   "rougeL": {
+    "mark": ">0.35",
+    "value": 0.8232758569572277,
+    "pass": true,
+    "clear_pass": true
+   },
+   "false_idk_rate": {
+    "mark": "<0.1",
+    "value": 0.004471451501949094,
+    "pass": true,
+    "clear_pass": true
+   },
+   "citation_presence": {
+    "mark": ">0.6",
+    "value": 0.9951845906902087,
+    "pass": true,
+    "clear_pass": true
+   },
+   "quote_then_idk": {
+    "mark": "<0.1",
+    "value": 0.0,
+    "pass": true,
+    "clear_pass": true
+   },
+   "non_english": {
+    "mark": "<0.01",
+    "value": 0.0,
+    "pass": true,
+    "clear_pass": true
+   }
+  }
+ },
+ "primary_pairs": [
+  "v4-base"
+ ]
+}

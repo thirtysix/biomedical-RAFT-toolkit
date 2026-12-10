@@ -1,0 +1,156 @@
+{
+ "train": {
+  "base": {
+   "n": 973,
+   "n_has_source": 818,
+   "n_no_source": 155,
+   "src_correct_behaviour": 0.843520782396088,
+   "src_false_idk": 0.13447432762836187,
+   "src_cites_source": 0.9633251833740831,
+   "src_cites_nonsource": 0.3643031784841076,
+   "src_yesno": {
+    "n": 818,
+    "n_yes": 768,
+    "n_no": 50,
+    "n_maybe": 0,
+    "decision_stated": 0.7946210268948656,
+    "accuracy": 0.7640586797066015,
+    "accuracy_when_stated": 0.9615384615384616,
+    "recall_yes": 0.7942708333333334,
+    "recall_no": 0.3,
+    "balanced_accuracy": 0.5471354166666667,
+    "balanced_accuracy_ci": [
+     0.4845834726304546,
+     0.6121229258787572
+    ],
+    "said_yes": 0.7603911980440098,
+    "said_no": 0.034229828850855744,
+    "said_maybe": 0.0
+   },
+   "nosrc_answers": 0.5032258064516129,
+   "nosrc_states_yesno": 0.38064516129032255,
+   "quote_rate": 0.7122302158273381,
+   "quote_exact": 0.6763668430335097,
+   "has_citation": 0.9660842754367934,
+   "truncated": 0.023638232271325797
+  },
+  "v4": {
+   "n": 973,
+   "n_has_source": 818,
+   "n_no_source": 155,
+   "src_correct_behaviour": 0.9070904645476773,
+   "src_false_idk": 0.003667481662591687,
+   "src_cites_source": 0.9070904645476773,
+   "src_cites_nonsource": 0.10268948655256724,
+   "src_yesno": {
+    "n": 818,
+    "n_yes": 768,
+    "n_no": 50,
+    "n_maybe": 0,
+    "decision_stated": 0.9963325183374083,
+    "accuracy": 0.9596577017114915,
+    "accuracy_when_stated": 0.9631901840490797,
+    "recall_yes": 0.96875,
+    "recall_no": 0.82,
+    "balanced_accuracy": 0.8943749999999999,
+    "balanced_accuracy_ci": [
+     0.8379238534345242,
+     0.9461797722990366
+    ],
+    "said_yes": 0.9193154034229829,
+    "said_no": 0.07701711491442542,
+    "said_maybe": 0.0
+   },
+   "nosrc_answers": 0.6838709677419355,
+   "nosrc_states_yesno": 0.6838709677419355,
+   "quote_rate": 0.94655704008222,
+   "quote_exact": 1.0,
+   "has_citation": 0.94655704008222,
+   "truncated": 0.0
+  },
+  "paired_src_correct_behaviour_v4_minus_base": [
+   0.06356968215158924,
+   [
+    0.03664425427872861,
+    0.09168704156479218
+   ]
+  ]
+ },
+ "deploy": {
+  "base": {
+   "n": 973,
+   "n_has_source": 818,
+   "n_no_source": 155,
+   "src_correct_behaviour": 0.9963325183374083,
+   "src_false_idk": 0.0024449877750611247,
+   "src_cites_source": 0.9987775061124694,
+   "src_cites_nonsource": 0.20660146699266504,
+   "src_yesno": {
+    "n": 818,
+    "n_yes": 768,
+    "n_no": 50,
+    "n_maybe": 0,
+    "decision_stated": 0.9731051344743277,
+    "accuracy": 0.9486552567237164,
+    "accuracy_when_stated": 0.9748743718592965,
+    "recall_yes": 0.97265625,
+    "recall_no": 0.58,
+    "balanced_accuracy": 0.776328125,
+    "balanced_accuracy_ci": [
+     0.7063727045862424,
+     0.842170578405109
+    ],
+    "said_yes": 0.9352078239608802,
+    "said_no": 0.037897310513447434,
+    "said_maybe": 0.0
+   },
+   "nosrc_answers": 0.5161290322580645,
+   "nosrc_states_yesno": 0.36774193548387096,
+   "quote_rate": 0.7718396711202467,
+   "quote_exact": 0.7628774422735346,
+   "has_citation": 0.9681397738951696,
+   "truncated": 0.014388489208633094
+  },
+  "v4": {
+   "n": 973,
+   "n_has_source": 818,
+   "n_no_source": 155,
+   "src_correct_behaviour": 0.9987775061124694,
+   "src_false_idk": 0.0,
+   "src_cites_source": 0.9987775061124694,
+   "src_cites_nonsource": 0.009779951100244499,
+   "src_yesno": {
+    "n": 818,
+    "n_yes": 768,
+    "n_no": 50,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.9926650366748166,
+    "accuracy_when_stated": 0.9926650366748166,
+    "recall_yes": 0.9921875,
+    "recall_no": 1.0,
+    "balanced_accuracy": 0.99609375,
+    "balanced_accuracy_ci": [
+     0.9927821522309711,
+     0.9987013408122357
+    ],
+    "said_yes": 0.9315403422982885,
+    "said_no": 0.06845965770171149,
+    "said_maybe": 0.0
+   },
+   "nosrc_answers": 0.3741935483870968,
+   "nosrc_states_yesno": 0.3741935483870968,
+   "quote_rate": 0.9003083247687564,
+   "quote_exact": 0.9972577696526508,
+   "has_citation": 0.9003083247687564,
+   "truncated": 0.0
+  },
+  "paired_src_correct_behaviour_v4_minus_base": [
+   0.0024449877750611247,
+   [
+    -0.0024449877750611247,
+    0.007334963325183374
+   ]
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+# The v4 run used CSC Roihu modules (python-pytorch/2.13 for training, python-vllm/0.29.0
+# for generation) on a GH200 GPU; data preparation and scoring ran locally in a venv.
+
+# data preparation and scoring
+datasets>=2.14
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+tqdm>=4.65
+rank-bm25>=0.2.2          # distractor retrieval (02/04/07)
+bm25s>=0.2                # hard-negative sets (v4_phaseB_sets.py)
+PyStemmer>=2.2
+rapidfuzz>=3.0
+rouge-score>=0.1.2
+requests>=2.31            # Elasticsearch queries (evaluation/retrieval)
+
+# training (scripts/training/roihu_v3)
+torch>=2.4
+transformers>=4.51
+peft>=0.13
+flash-attn>=2.6           # padding-free batches
+
+# generation (scripts/evaluation/eval11k/generate.py)
+vllm>=0.8

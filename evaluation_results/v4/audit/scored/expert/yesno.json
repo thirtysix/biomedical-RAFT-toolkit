@@ -1,0 +1,65 @@
+{
+ "n": 622,
+ "gold": {
+  "yes": 396,
+  "no": 147,
+  "maybe": 79
+ },
+ "base": {
+  "balanced_yes_no": 46.1,
+  "ci": [
+   42.3,
+   49.7
+  ],
+  "balanced_3class": 30.7,
+  "recall": {
+   "yes": 74.5,
+   "no": 17.7,
+   "maybe": 0.0
+  },
+  "stated": {
+   "yes": 405,
+   "no": 33,
+   "maybe": 0,
+   "null": 184
+  }
+ },
+ "base_tunedB": {
+  "balanced_yes_no": 67.2,
+  "ci": [
+   62.8,
+   71.0
+  ],
+  "balanced_3class": 45.6,
+  "recall": {
+   "yes": 92.2,
+   "no": 42.2,
+   "maybe": 2.5
+  },
+  "stated": {
+   "yes": 510,
+   "no": 104,
+   "maybe": 7,
+   "null": 1
+  }
+ },
+ "v4": {
+  "balanced_yes_no": 82.3,
+  "ci": [
+   79.2,
+   85.3
+  ],
+  "balanced_3class": 54.9,
+  "recall": {
+   "yes": 71.5,
+   "no": 93.2,
+   "maybe": 0.0
+  },
+  "stated": {
+   "yes": 328,
+   "no": 282,
+   "maybe": 0,
+   "null": 12
+  }
+ }
+}

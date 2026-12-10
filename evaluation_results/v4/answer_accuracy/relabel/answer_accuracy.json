@@ -1,0 +1,235 @@
+{
+ "post_hoc": true,
+ "pred_dir": "evaluation_results/v4/raw/relabel",
+ "results": {
+  "base": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9072426937738246,
+    "accuracy": 0.8475222363405337,
+    "accuracy_when_stated": 0.9341736694677871,
+    "recall_yes": 0.8834688346883469,
+    "recall_no": 0.30612244897959184,
+    "balanced_accuracy": 0.5947956418339694,
+    "balanced_accuracy_ci": [
+     0.5267156350681735,
+     0.6573748410108853
+    ],
+    "said_yes": 0.8513341804320204,
+    "said_no": 0.05590851334180432,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.875,
+    "accuracy_when_stated": 0.875,
+    "recall_yes": 1.0,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.75,
+    "balanced_accuracy_ci": [
+     0.5,
+     1.0
+    ],
+    "said_yes": 0.875,
+    "said_no": 0.125,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9062901155327343,
+    "accuracy": 0.8472400513478819,
+    "accuracy_when_stated": 0.9348441926345609,
+    "recall_yes": 0.8825136612021858,
+    "recall_no": 0.2978723404255319,
+    "balanced_accuracy": 0.5901930008138588,
+    "balanced_accuracy_ci": [
+     0.5229777647356689,
+     0.6570897066080925
+    ],
+    "said_yes": 0.8510911424903723,
+    "said_no": 0.055198973042362,
+    "said_maybe": 0.0
+   }
+  },
+  "v3": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.0,
+    "accuracy": 0.0,
+    "accuracy_when_stated": null,
+    "recall_yes": 0.0,
+    "recall_no": 0.0,
+    "balanced_accuracy": 0.0,
+    "balanced_accuracy_ci": [
+     0.0,
+     0.0
+    ],
+    "said_yes": 0.0,
+    "said_no": 0.0,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 0.0,
+    "accuracy": 0.0,
+    "accuracy_when_stated": null,
+    "recall_yes": 0.0,
+    "recall_no": 0.0,
+    "balanced_accuracy": 0.0,
+    "balanced_accuracy_ci": [
+     0.0,
+     0.0
+    ],
+    "said_yes": 0.0,
+    "said_no": 0.0,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.0,
+    "accuracy": 0.0,
+    "accuracy_when_stated": null,
+    "recall_yes": 0.0,
+    "recall_no": 0.0,
+    "balanced_accuracy": 0.0,
+    "balanced_accuracy_ci": [
+     0.0,
+     0.0
+    ],
+    "said_yes": 0.0,
+    "said_no": 0.0,
+    "said_maybe": 0.0
+   }
+  },
+  "v4": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9987293519695044,
+    "accuracy": 0.9720457433290979,
+    "accuracy_when_stated": 0.9732824427480916,
+    "recall_yes": 0.9769647696476965,
+    "recall_no": 0.8979591836734694,
+    "balanced_accuracy": 0.937461976660583,
+    "balanced_accuracy_ci": [
+     0.8897781158098707,
+     0.9766536725383451
+    ],
+    "said_yes": 0.9224904701397713,
+    "said_no": 0.07623888182973317,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.625,
+    "accuracy_when_stated": 0.625,
+    "recall_yes": 0.6666666666666666,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.5833333333333333,
+    "balanced_accuracy_ci": [
+     0.21428571428571427,
+     0.9285714285714286
+    ],
+    "said_yes": 0.625,
+    "said_no": 0.375,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9987163029525032,
+    "accuracy": 0.975609756097561,
+    "accuracy_when_stated": 0.9768637532133676,
+    "recall_yes": 0.9795081967213115,
+    "recall_no": 0.9148936170212766,
+    "balanced_accuracy": 0.9472009068712941,
+    "balanced_accuracy_ci": [
+     0.9005436553641292,
+     0.9820815190881698
+    ],
+    "said_yes": 0.9255455712451861,
+    "said_no": 0.07317073170731707,
+    "said_maybe": 0.0
+   }
+  }
+ },
+ "unstated_examples": {
+  "base": [
+   {
+    "idx": 50,
+    "response": "The provided documents do not contain information about \"mild asthma\" or the basal expression of bone morphogenetic protein (BMP) receptors in mild asthma. While [D3] discusses BMP receptor expression in asthmatic airways, it reports significant down-regulation of specific receptors (ALK-2, ALK-6, a"
+   },
+   {
+    "idx": 68,
+    "response": "The provided documents do not indicate that brain energy metabolism is generally increased by chronic administration of bupropion. Instead, they report specific changes in enzyme activities related to mitochondrial function and energy metabolism in the brain of rats treated with bupropion.\n\nSpecific"
+   },
+   {
+    "idx": 478,
+    "response": "Androgen receptor (AR) status is not highly conserved during tumor progression of breast cancer, as discrepancies were observed between primary tumors and matching metastases or recurrences.\n\nSpecifically, in a study evaluating AR status in primary breast cancers and their corresponding metastases a"
+   },
+   {
+    "idx": 610,
+    "response": "Head-to-head randomized trials are not *mostly* industry sponsored, nor are they *almost always* favorable to industry sponsors, though the evidence shows a strong association between industry funding and favorable outcomes.\n\nFrom document [D2], industry-sponsored trials were more common in terms of"
+   },
+   {
+    "idx": 726,
+    "response": "The provided documents do not state that netrin-1 overexpression correlates with breakdown of the blood-retina barrier or retinal neovascularization. While [D4] shows that netrin-1 expression increases during retinal neovascularization in a murine model of oxygen-induced retinopathy, it does not exp"
+   }
+  ],
+  "v3": [
+   {
+    "idx": 43,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 50,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 61,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 68,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 75,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   }
+  ],
+  "v4": [
+   {
+    "idx": 5401,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5) discuss related topics, but none of them addresses this question."
+   }
+  ]
+ }
+}

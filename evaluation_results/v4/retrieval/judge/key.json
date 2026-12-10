@@ -1,0 +1,802 @@
+[
+{
+"item": 0,
+"group": "B",
+"arm": "v4",
+"idx": 3320,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 1,
+"group": "B",
+"arm": "base",
+"idx": 7255,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 2,
+"group": "A",
+"arm": "v4",
+"idx": 5680,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 3,
+"group": "B",
+"arm": "base",
+"idx": 826,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 4,
+"group": "A",
+"arm": "v4",
+"idx": 5842,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 5,
+"group": "B",
+"arm": "base",
+"idx": 9272,
+"gold": "no",
+"decision": null
+},
+{
+"item": 6,
+"group": "A",
+"arm": "v4",
+"idx": 426,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 7,
+"group": "A",
+"arm": "v4",
+"idx": 3014,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 8,
+"group": "B",
+"arm": "base",
+"idx": 1811,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 9,
+"group": "A",
+"arm": "v4",
+"idx": 8832,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 10,
+"group": "B",
+"arm": "base",
+"idx": 8883,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 11,
+"group": "A",
+"arm": "v4",
+"idx": 7327,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 12,
+"group": "A",
+"arm": "v4",
+"idx": 760,
+"gold": "yes",
+"decision": "no"
+},
+{
+"item": 13,
+"group": "B",
+"arm": "base",
+"idx": 8814,
+"gold": "no",
+"decision": null
+},
+{
+"item": 14,
+"group": "A",
+"arm": "v4",
+"idx": 566,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 15,
+"group": "B",
+"arm": "v4",
+"idx": 8410,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 16,
+"group": "B",
+"arm": "v4",
+"idx": 3529,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 17,
+"group": "A",
+"arm": "v4",
+"idx": 7879,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 18,
+"group": "A",
+"arm": "v4",
+"idx": 2952,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 19,
+"group": "B",
+"arm": "v4",
+"idx": 10453,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 20,
+"group": "B",
+"arm": "v4",
+"idx": 2178,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 21,
+"group": "A",
+"arm": "v4",
+"idx": 2101,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 22,
+"group": "B",
+"arm": "v4",
+"idx": 5751,
+"gold": "yes",
+"decision": "no"
+},
+{
+"item": 23,
+"group": "A",
+"arm": "v4",
+"idx": 7527,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 24,
+"group": "A",
+"arm": "v4",
+"idx": 8031,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 25,
+"group": "B",
+"arm": "base",
+"idx": 6247,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 26,
+"group": "B",
+"arm": "v4",
+"idx": 4624,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 27,
+"group": "A",
+"arm": "v4",
+"idx": 562,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 28,
+"group": "B",
+"arm": "v4",
+"idx": 4746,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 29,
+"group": "B",
+"arm": "v4",
+"idx": 1120,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 30,
+"group": "A",
+"arm": "v4",
+"idx": 1250,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 31,
+"group": "A",
+"arm": "v4",
+"idx": 7748,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 32,
+"group": "B",
+"arm": "v4",
+"idx": 10136,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 33,
+"group": "B",
+"arm": "base",
+"idx": 6124,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 34,
+"group": "B",
+"arm": "v4",
+"idx": 10014,
+"gold": "no",
+"decision": "yes"
+},
+{
+"item": 35,
+"group": "A",
+"arm": "v4",
+"idx": 3283,
+"gold": "no",
+"decision": "no"
+},
+{
+"item": 36,
+"group": "B",
+"arm": "base",
+"idx": 3574,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 37,
+"group": "B",
+"arm": "base",
+"idx": 1398,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 38,
+"group": "A",
+"arm": "v4",
+"idx": 4041,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 39,
+"group": "B",
+"arm": "v4",
+"idx": 10602,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 40,
+"group": "A",
+"arm": "v4",
+"idx": 4480,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 41,
+"group": "B",
+"arm": "v4",
+"idx": 10549,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 42,
+"group": "B",
+"arm": "v4",
+"idx": 10745,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 43,
+"group": "B",
+"arm": "v4",
+"idx": 1928,
+"gold": "yes",
+"decision": "no"
+},
+{
+"item": 44,
+"group": "B",
+"arm": "base",
+"idx": 6716,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 45,
+"group": "A",
+"arm": "v4",
+"idx": 925,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 46,
+"group": "A",
+"arm": "v4",
+"idx": 8004,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 47,
+"group": "B",
+"arm": "base",
+"idx": 8521,
+"gold": "yes",
+"decision": "no"
+},
+{
+"item": 48,
+"group": "A",
+"arm": "v4",
+"idx": 1700,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 49,
+"group": "B",
+"arm": "v4",
+"idx": 5904,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 50,
+"group": "A",
+"arm": "v4",
+"idx": 726,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 51,
+"group": "A",
+"arm": "v4",
+"idx": 8634,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 52,
+"group": "B",
+"arm": "base",
+"idx": 3327,
+"gold": "no",
+"decision": null
+},
+{
+"item": 53,
+"group": "B",
+"arm": "base",
+"idx": 847,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 54,
+"group": "B",
+"arm": "v4",
+"idx": 10783,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 55,
+"group": "B",
+"arm": "v4",
+"idx": 3816,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 56,
+"group": "B",
+"arm": "base",
+"idx": 5968,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 57,
+"group": "B",
+"arm": "v4",
+"idx": 1169,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 58,
+"group": "B",
+"arm": "base",
+"idx": 5148,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 59,
+"group": "B",
+"arm": "v4",
+"idx": 9283,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 60,
+"group": "A",
+"arm": "v4",
+"idx": 917,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 61,
+"group": "A",
+"arm": "v4",
+"idx": 7596,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 62,
+"group": "A",
+"arm": "v4",
+"idx": 3074,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 63,
+"group": "B",
+"arm": "base",
+"idx": 1909,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 64,
+"group": "B",
+"arm": "base",
+"idx": 4035,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 65,
+"group": "A",
+"arm": "v4",
+"idx": 664,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 66,
+"group": "B",
+"arm": "base",
+"idx": 9573,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 67,
+"group": "B",
+"arm": "v4",
+"idx": 1596,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 68,
+"group": "B",
+"arm": "v4",
+"idx": 1850,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 69,
+"group": "A",
+"arm": "v4",
+"idx": 5368,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 70,
+"group": "A",
+"arm": "v4",
+"idx": 5671,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 71,
+"group": "B",
+"arm": "base",
+"idx": 7995,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 72,
+"group": "A",
+"arm": "v4",
+"idx": 8610,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 73,
+"group": "B",
+"arm": "base",
+"idx": 5910,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 74,
+"group": "B",
+"arm": "base",
+"idx": 3729,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 75,
+"group": "A",
+"arm": "v4",
+"idx": 1223,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 76,
+"group": "A",
+"arm": "v4",
+"idx": 5712,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 77,
+"group": "B",
+"arm": "v4",
+"idx": 3339,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 78,
+"group": "B",
+"arm": "v4",
+"idx": 5977,
+"gold": "no",
+"decision": "yes"
+},
+{
+"item": 79,
+"group": "A",
+"arm": "v4",
+"idx": 5333,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 80,
+"group": "B",
+"arm": "base",
+"idx": 8254,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 81,
+"group": "B",
+"arm": "v4",
+"idx": 7040,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 82,
+"group": "A",
+"arm": "v4",
+"idx": 1854,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 83,
+"group": "B",
+"arm": "v4",
+"idx": 9804,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 84,
+"group": "B",
+"arm": "base",
+"idx": 10280,
+"gold": "yes",
+"decision": "no"
+},
+{
+"item": 85,
+"group": "B",
+"arm": "base",
+"idx": 5110,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 86,
+"group": "A",
+"arm": "v4",
+"idx": 2001,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 87,
+"group": "A",
+"arm": "v4",
+"idx": 1320,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 88,
+"group": "B",
+"arm": "base",
+"idx": 6920,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 89,
+"group": "B",
+"arm": "base",
+"idx": 4057,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 90,
+"group": "B",
+"arm": "base",
+"idx": 541,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 91,
+"group": "B",
+"arm": "v4",
+"idx": 8574,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 92,
+"group": "A",
+"arm": "v4",
+"idx": 556,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 93,
+"group": "A",
+"arm": "v4",
+"idx": 6899,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 94,
+"group": "A",
+"arm": "v4",
+"idx": 5048,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 95,
+"group": "B",
+"arm": "v4",
+"idx": 8018,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 96,
+"group": "B",
+"arm": "base",
+"idx": 4085,
+"gold": "yes",
+"decision": "no"
+},
+{
+"item": 97,
+"group": "B",
+"arm": "v4",
+"idx": 6873,
+"gold": "yes",
+"decision": "yes"
+},
+{
+"item": 98,
+"group": "B",
+"arm": "base",
+"idx": 5401,
+"gold": "yes",
+"decision": null
+},
+{
+"item": 99,
+"group": "B",
+"arm": "v4",
+"idx": 10397,
+"gold": "yes",
+"decision": "yes"
+}
+]

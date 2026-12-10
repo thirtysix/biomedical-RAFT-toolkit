@@ -1,0 +1,162 @@
+{
+ "post_hoc": true,
+ "pred_dir": "evaluation_results/v4/raw/v4test",
+ "results": {
+  "base": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9085133418043202,
+    "accuracy": 0.8475222363405337,
+    "accuracy_when_stated": 0.9328671328671329,
+    "recall_yes": 0.8834688346883469,
+    "recall_no": 0.30612244897959184,
+    "balanced_accuracy": 0.5947956418339694,
+    "balanced_accuracy_ci": [
+     0.5296951716234348,
+     0.6605802319635661
+    ],
+    "said_yes": 0.8538754764930114,
+    "said_no": 0.054637865311308764,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.875,
+    "accuracy_when_stated": 0.875,
+    "recall_yes": 1.0,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.75,
+    "balanced_accuracy_ci": [
+     0.5,
+     1.0
+    ],
+    "said_yes": 0.875,
+    "said_no": 0.125,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9075738125802311,
+    "accuracy": 0.8472400513478819,
+    "accuracy_when_stated": 0.9335219236209336,
+    "recall_yes": 0.8825136612021858,
+    "recall_no": 0.2978723404255319,
+    "balanced_accuracy": 0.5901930008138588,
+    "balanced_accuracy_ci": [
+     0.5246787005223151,
+     0.6563905082569933
+    ],
+    "said_yes": 0.8536585365853658,
+    "said_no": 0.05391527599486521,
+    "said_maybe": 0.0
+   }
+  },
+  "v4": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9961880559085133,
+    "accuracy": 0.9733163913595934,
+    "accuracy_when_stated": 0.9770408163265306,
+    "recall_yes": 0.978319783197832,
+    "recall_no": 0.8979591836734694,
+    "balanced_accuracy": 0.9381394834356507,
+    "balanced_accuracy_ci": [
+     0.8887817417246474,
+     0.9776735715745057
+    ],
+    "said_yes": 0.9224904701397713,
+    "said_no": 0.07369758576874205,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.875,
+    "accuracy_when_stated": 0.875,
+    "recall_yes": 1.0,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.75,
+    "balanced_accuracy_ci": [
+     0.5,
+     1.0
+    ],
+    "said_yes": 0.875,
+    "said_no": 0.125,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9961489088575096,
+    "accuracy": 0.9743260590500642,
+    "accuracy_when_stated": 0.9780927835051546,
+    "recall_yes": 0.9781420765027322,
+    "recall_no": 0.9148936170212766,
+    "balanced_accuracy": 0.9465178467620043,
+    "balanced_accuracy_ci": [
+     0.9050372987206838,
+     0.9798637155498259
+    ],
+    "said_yes": 0.9229781771501926,
+    "said_no": 0.07317073170731707,
+    "said_maybe": 0.0
+   }
+  }
+ },
+ "unstated_examples": {
+  "base": [
+   {
+    "idx": 50,
+    "response": "The provided document [D5] discusses the expression of bone morphogenetic protein (BMP) receptors in asthmatic airways. It states that compared with normal airways, there was a significant down-regulation of ALK-2 (P = 0.001), ALK-6 (P = 0.0009), and BMPRII (P = 0.009) expression in asthma. However,"
+   },
+   {
+    "idx": 61,
+    "response": "The provided documents do not contain information about \"developmental delay in hypoxia-induced HO-1 expression\" or its direct relationship to gut injury in a developmental context. While [D5] discusses the expression of heme oxygenase-1 (HO-1) in immature versus mature rat guts in response to hyper"
+   },
+   {
+    "idx": 252,
+    "response": "The provided documents do not definitively establish that precise nail tip positioning after tibial intramedullary nailing prevents anterior knee pain (AKP). \n\nDocument [D2] indicates that anterior knee pain (AKP) is a common complication following intramedullary nailing of tibial shaft fractures an"
+   },
+   {
+    "idx": 453,
+    "response": "Pravastatin does not affect insulin sensitivity or adipocytokines levels in healthy nondiabetic patients. \n\nIn the study by D1, pravastatin treatment decreased total cholesterol, low-density lipoprotein cholesterol, and triglycerides, but did not affect glucose and insulin levels, the Quantitative I"
+   },
+   {
+    "idx": 459,
+    "response": "The question \"Does gC-MS analysis of bioactive compounds in the methanol extract of Clerodendrum viscosum leave?\" is unclear or possibly misphrased. \"gC-MS\" is likely a typo or misstatement\u2014intended to be \"GC-MS\" (Gas Chromatography-Mass Spectrometry), which is a technique used to analyze and charac"
+   }
+  ],
+  "v4": [
+   {
+    "idx": 780,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5, D6) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 1863,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5, D6) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 2426,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5) discuss related topics, but none of them addresses this question."
+   }
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "test_oracles_seen_in_30k_any_role": 52,
+ "mean_frac_distractors_seen_30k": 0.923,
+ "mean_frac_distractors_seen_as_oracle_30k": 0.146,
+ "has_oracle=False": {
+  "all_seen": {
+   "n": 1199,
+   "base": 93.0,
+   "v4": 99.2
+  },
+  "none_seen": {
+   "n": 49,
+   "base": 22.4,
+   "v4": 95.9
+  },
+  "some_seen": {
+   "n": 925,
+   "base": 78.4,
+   "v4": 98.5
+  }
+ },
+ "has_oracle=True": {
+  "all_seen": {
+   "n": 6897,
+   "base": 95.7,
+   "v4": 99.8
+  },
+  "none_seen": {
+   "n": 193,
+   "base": 95.3,
+   "v4": 93.3
+  },
+  "some_seen": {
+   "n": 1632,
+   "base": 95.5,
+   "v4": 99.0
+  }
+ },
+ "pqa_labeled_total": 1000,
+ "pqa_labeled_in_train": 898,
+ "pqa_labeled_in_validation": 37,
+ "pqa_labeled_in_test": 65,
+ "pqa_labeled_in_30k_sample": 211
+}

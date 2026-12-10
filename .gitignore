@@ -1,0 +1,94 @@
+# RAFT Fine-tuning .gitignore
+# ============================
+
+# Data directories (often large)
+data/
+!data/.gitkeep
+
+# Model checkpoints (large files)
+checkpoints/
+!checkpoints/.gitkeep
+
+# Log files
+logs/
+*.log
+*.out
+*.err
+
+# HuggingFace cache
+.hf_cache/
+.cache/
+
+# SLURM output files
+slurm-*.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# TensorBoard
+runs/
+events.out.tfevents.*
+
+# Weights & Biases
+wandb/
+
+# Environment variables (contains secrets)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Large model files (if accidentally committed)
+*.bin
+*.safetensors
+*.gguf
+*.ggml
+
+# Raw generations and per-row scores (large; regenerate with the scripts)
+evaluation_results/**/raw/
+evaluation_results/**/*_scored.jsonl
+predictions.jsonl
+
+# Auto-generated project context for Claude Code
+CLAUDE.md

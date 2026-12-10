@@ -1,0 +1,170 @@
+{
+ "post_hoc": true,
+ "pred_dir": "evaluation_results/v4/raw/v4test",
+ "results": {
+  "base": {
+   "all": {
+    "n": 8545,
+    "n_yes": 7882,
+    "n_no": 656,
+    "n_maybe": 7,
+    "decision_stated": 0.9005266237565828,
+    "accuracy": 0.8403744880046811,
+    "accuracy_when_stated": 0.9332033788174139,
+    "recall_yes": 0.8745242324283177,
+    "recall_no": 0.43902439024390244,
+    "balanced_accuracy": 0.6567743113361101,
+    "balanced_accuracy_ci": [
+     0.6370006280951963,
+     0.6750282044059123
+    ],
+    "said_yes": 0.8298420128730252,
+    "said_no": 0.07068461088355764,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 54,
+    "n_yes": 35,
+    "n_no": 19,
+    "n_maybe": 0,
+    "decision_stated": 0.8888888888888888,
+    "accuracy": 0.8148148148148148,
+    "accuracy_when_stated": 0.9166666666666666,
+    "recall_yes": 0.9428571428571428,
+    "recall_no": 0.5789473684210527,
+    "balanced_accuracy": 0.7609022556390977,
+    "balanced_accuracy_ci": [
+     0.6410220864661654,
+     0.8688394276629571
+    ],
+    "said_yes": 0.6851851851851852,
+    "said_no": 0.2037037037037037,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 8491,
+    "n_yes": 7847,
+    "n_no": 637,
+    "n_maybe": 7,
+    "decision_stated": 0.900600635967495,
+    "accuracy": 0.8405370392179955,
+    "accuracy_when_stated": 0.9333071792859945,
+    "recall_yes": 0.8742194469223907,
+    "recall_no": 0.434850863422292,
+    "balanced_accuracy": 0.6545351551723414,
+    "balanced_accuracy_ci": [
+     0.6349829929843483,
+     0.6735691608071563
+    ],
+    "said_yes": 0.8307619832764103,
+    "said_no": 0.06983865269108468,
+    "said_maybe": 0.0
+   }
+  },
+  "v4": {
+   "all": {
+    "n": 8545,
+    "n_yes": 7882,
+    "n_no": 656,
+    "n_maybe": 7,
+    "decision_stated": 0.9960210649502633,
+    "accuracy": 0.9659449970743125,
+    "accuracy_when_stated": 0.9698037833392081,
+    "recall_yes": 0.9723420451662015,
+    "recall_no": 0.899390243902439,
+    "balanced_accuracy": 0.9358661445343203,
+    "balanced_accuracy_ci": [
+     0.923337057716169,
+     0.9478418695541274
+    ],
+    "said_yes": 0.9039204212990053,
+    "said_no": 0.09210064365125804,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 54,
+    "n_yes": 35,
+    "n_no": 19,
+    "n_maybe": 0,
+    "decision_stated": 0.9259259259259259,
+    "accuracy": 0.8333333333333334,
+    "accuracy_when_stated": 0.9,
+    "recall_yes": 0.9714285714285714,
+    "recall_no": 0.5789473684210527,
+    "balanced_accuracy": 0.7751879699248121,
+    "balanced_accuracy_ci": [
+     0.659890977443609,
+     0.8982511923688394
+    ],
+    "said_yes": 0.7222222222222222,
+    "said_no": 0.2037037037037037,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 8491,
+    "n_yes": 7847,
+    "n_no": 637,
+    "n_maybe": 7,
+    "decision_stated": 0.9964668472500294,
+    "accuracy": 0.9667883641502768,
+    "accuracy_when_stated": 0.9702162864909585,
+    "recall_yes": 0.9723461195361285,
+    "recall_no": 0.9089481946624803,
+    "balanced_accuracy": 0.9406471570993045,
+    "balanced_accuracy_ci": [
+     0.9280450928559927,
+     0.9516806764064479
+    ],
+    "said_yes": 0.9050759627841244,
+    "said_no": 0.09139088446590507,
+    "said_maybe": 0.0
+   }
+  }
+ },
+ "unstated_examples": {
+  "base": [
+   {
+    "idx": 3,
+    "response": "Pad count is not a poor measure of the severity of urinary incontinence, according to the provided document [D3]. The study analyzed the correlation between the number of pads used and the weight of urine loss (a direct measure of incontinence severity). It found a statistically significant Spearman"
+   },
+   {
+    "idx": 6,
+    "response": "The MCBS Access to Care (ATC) file is designed to provide timely access to information on the Medicare population, but due to its complex sampling design and expedited processing, it is difficult to use for making both \"always-enrolled\" and \"ever-enrolled\" estimates. The study describes the ATC file"
+   },
+   {
+    "idx": 11,
+    "response": "The provided documents do not support the claim that \"only one-third of patients managed in rheumatology\" or that there is a specific proportion of patients with ankylosing spondylitis (AS) managed in rheumatology equal to one-third.\n\nInstead, Document [D1] provides data on the prevalence of AS in p"
+   },
+   {
+    "idx": 19,
+    "response": "Genitourinary resection at the time of cytoreductive surgery (CRS) and heated intraperitoneal chemotherapy (HIPEC) for peritoneal carcinomatosis is **not associated with increased morbidity or worsened oncologic outcomes** in the case-matched study described in [D5].\n\nThe study evaluated 34 patients"
+   },
+   {
+    "idx": 20,
+    "response": "The provided document [D1] indicates that knockdown of metadherin (MTDH) in osteosarcoma (OS) cell lines U2OS and SOSP-M resulted in a significant reduction in metastatic propensity, cell proliferation, migration, invasion, and epithelial-mesenchymal transition (EMT). It also states that overexpress"
+   }
+  ],
+  "v4": [
+   {
+    "idx": 402,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 700,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5, D6) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 757,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5, D6) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 780,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5, D6) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 1547,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5, D6) discuss related topics, but none of them addresses this question."
+   }
+  ]
+ }
+}

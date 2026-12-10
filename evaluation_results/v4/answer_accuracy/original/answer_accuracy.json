@@ -1,0 +1,218 @@
+{
+ "post_hoc": true,
+ "pred_dir": "evaluation_results/v4/raw/original",
+ "results": {
+  "base": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9034307496823379,
+    "accuracy": 0.8462515883100381,
+    "accuracy_when_stated": 0.9367088607594937,
+    "recall_yes": 0.8834688346883469,
+    "recall_no": 0.2857142857142857,
+    "balanced_accuracy": 0.5845915602013163,
+    "balanced_accuracy_ci": [
+     0.5169821327957396,
+     0.6505611365496924
+    ],
+    "said_yes": 0.8513341804320204,
+    "said_no": 0.052096569250317665,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.875,
+    "accuracy_when_stated": 0.875,
+    "recall_yes": 1.0,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.75,
+    "balanced_accuracy_ci": [
+     0.5,
+     1.0
+    ],
+    "said_yes": 0.875,
+    "said_no": 0.125,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9024390243902439,
+    "accuracy": 0.8459563543003851,
+    "accuracy_when_stated": 0.9374110953058321,
+    "recall_yes": 0.8825136612021858,
+    "recall_no": 0.2765957446808511,
+    "balanced_accuracy": 0.5795547029415185,
+    "balanced_accuracy_ci": [
+     0.5180920012008787,
+     0.6490880615945008
+    ],
+    "said_yes": 0.8510911424903723,
+    "said_no": 0.051347881899871634,
+    "said_maybe": 0.0
+   }
+  },
+  "v3": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.9783989834815756,
+    "accuracy_when_stated": 0.9783989834815756,
+    "recall_yes": 0.983739837398374,
+    "recall_no": 0.8979591836734694,
+    "balanced_accuracy": 0.9408495105359217,
+    "balanced_accuracy_ci": [
+     0.8904915583026866,
+     0.9798252201460579
+    ],
+    "said_yes": 0.928843710292249,
+    "said_no": 0.07115628970775095,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.875,
+    "accuracy_when_stated": 0.875,
+    "recall_yes": 1.0,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.75,
+    "balanced_accuracy_ci": [
+     0.5,
+     1.0
+    ],
+    "said_yes": 0.875,
+    "said_no": 0.125,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.9794608472400513,
+    "accuracy_when_stated": 0.9794608472400513,
+    "recall_yes": 0.9836065573770492,
+    "recall_no": 0.9148936170212766,
+    "balanced_accuracy": 0.9492500871991629,
+    "balanced_accuracy_ci": [
+     0.9032781845298516,
+     0.9843204742666583
+    ],
+    "said_yes": 0.9293966623876765,
+    "said_no": 0.07060333761232349,
+    "said_maybe": 0.0
+   }
+  },
+  "v4": {
+   "all": {
+    "n": 787,
+    "n_yes": 738,
+    "n_no": 49,
+    "n_maybe": 0,
+    "decision_stated": 0.9974587039390089,
+    "accuracy": 0.9720457433290979,
+    "accuracy_when_stated": 0.9745222929936306,
+    "recall_yes": 0.9769647696476965,
+    "recall_no": 0.8979591836734694,
+    "balanced_accuracy": 0.937461976660583,
+    "balanced_accuracy_ci": [
+     0.8891344746357357,
+     0.9767293998308701
+    ],
+    "said_yes": 0.9212198221092758,
+    "said_no": 0.07623888182973317,
+    "said_maybe": 0.0
+   },
+   "bioasq": {
+    "n": 8,
+    "n_yes": 6,
+    "n_no": 2,
+    "n_maybe": 0,
+    "decision_stated": 1.0,
+    "accuracy": 0.625,
+    "accuracy_when_stated": 0.625,
+    "recall_yes": 0.6666666666666666,
+    "recall_no": 0.5,
+    "balanced_accuracy": 0.5833333333333333,
+    "balanced_accuracy_ci": [
+     0.21428571428571427,
+     0.9285714285714286
+    ],
+    "said_yes": 0.625,
+    "said_no": 0.375,
+    "said_maybe": 0.0
+   },
+   "pubmedqa": {
+    "n": 779,
+    "n_yes": 732,
+    "n_no": 47,
+    "n_maybe": 0,
+    "decision_stated": 0.9974326059050064,
+    "accuracy": 0.975609756097561,
+    "accuracy_when_stated": 0.9781209781209781,
+    "recall_yes": 0.9795081967213115,
+    "recall_no": 0.9148936170212766,
+    "balanced_accuracy": 0.9472009068712941,
+    "balanced_accuracy_ci": [
+     0.9003100031029057,
+     0.9816731602130833
+    ],
+    "said_yes": 0.9242618741976893,
+    "said_no": 0.07317073170731707,
+    "said_maybe": 0.0
+   }
+  }
+ },
+ "unstated_examples": {
+  "base": [
+   {
+    "idx": 50,
+    "response": "The provided documents do not contain information about \"mild asthma\" or the \"basal expression\" of bone morphogenetic protein (BMP) receptors in mild asthma. While [D1] discusses BMP receptor expression in asthmatic airways, it reports that there was a significant down-regulation of ALK-2 (P = 0.001"
+   },
+   {
+    "idx": 478,
+    "response": "Androgen receptor (AR) status is not highly conserved during tumor progression of breast cancer, as discrepancies were observed between primary tumors and matching metastases or recurrences.\n\nSpecifically, in a study evaluating AR status in primary breast cancers and their corresponding metastases a"
+   },
+   {
+    "idx": 610,
+    "response": "Head-to-head randomized trials are not *mostly* industry sponsored, nor are they *almost always* favorable to industry sponsors, though the evidence shows a strong association between industry funding and favorable outcomes.\n\nAccording to [D1], industry-sponsored trials were more common in terms of "
+   },
+   {
+    "idx": 726,
+    "response": "The provided documents do not contain information linking netrin-1 overexpression to the breakdown of the blood-retina barrier or retinal neovascularization in oxygen-induced retinopathy. While [D1] shows that netrin-1 expression increases during retinal neovascularization in a murine model of oxyge"
+   },
+   {
+    "idx": 780,
+    "response": "The provided documents do not contain any information about the reliability of ultrasonography compared to anthropometry for assessing visceral fat in obese children. Therefore, based on the given documents, this question cannot be answered."
+   }
+  ],
+  "v3": [],
+  "v4": [
+   {
+    "idx": 780,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4) discuss related topics, but none of them addresses this question."
+   },
+   {
+    "idx": 5401,
+    "response": "I cannot answer this question from the provided documents. They (D1, D2, D3, D4, D5) discuss related topics, but none of them addresses this question."
+   }
+  ]
+ }
+}
