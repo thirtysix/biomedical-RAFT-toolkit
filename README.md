@@ -1,22 +1,60 @@
 # biomedical-RAFT-toolkit
 
-Code and evaluation reports for **PubMed RAFT v4**, a LoRA fine-tune of
-[Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) that answers yes/no
-biomedical research questions from a few retrieved PubMed abstracts. Given numbered documents and a
-question, the model states a decision first ("Yes." / "No."), cites the document it relies on and
-quotes the supporting sentences verbatim. When none of the documents is the source study, it is
-trained to say it cannot answer. At 4B parameters it runs on a laptop, so documents and questions
-stay on the machine.
+Code and evaluation reports for **PubMed RAFT v5**, a LoRA fine-tune of
+[Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) that answers yes/no biomedical
+research questions from five retrieved PubMed abstract chunks, and says so when the chunks do not settle the
+question. It states a decision first ("Yes." / "No."), cites the document it relies on and quotes the deciding
+sentence verbatim. At 4B parameters it runs on a laptop, so documents and questions stay on the machine.
 
-Weights (merged bf16, LoRA adapter, GGUF Q8_0 and Q4_K_M) and the model card:
-[harlanb/pubmed-raft-qwen3-4b](https://huggingface.co/harlanb/pubmed-raft-qwen3-4b), tag `v4`.
+- Adapter and model card: [harlanb/pubmed-raft-qwen3-4b-v5](https://huggingface.co/harlanb/pubmed-raft-qwen3-4b-v5)
+- Benchmark (1,100 rows, a rehydration script instead of abstract text, a scorer, results for twelve models):
+  [harlanb/pubmed-rag-abstention-benchmark](https://huggingface.co/datasets/harlanb/pubmed-rag-abstention-benchmark)
 
-**In short:** compared with the untuned base model given a prompt written for it, v4 makes better
-yes/no calls and quotes exactly. It does not behave correctly more often overall, and under real
-retrieval it answers when it should abstain. The limitations below matter more than the headline
-numbers.
+**In short:** when the retrieved chunks do not settle the question, v5 answers about 8 to 20% of the time,
+depending on the question set; its untuned base answers 60 to 68%. Current untuned models of 31 to 35B
+parameters do about as well as v5, and a closed model does better. v5 answers fewer questions overall, and some
+of the ones it declines were answerable. The model card has the full evaluation and its limitations.
 
-## Results
+## v5 results
+
+Percent of rows where the model states yes or no, first where the chunks do not settle the question (lower is
+better), then where they do. Labels come from model readers of three families; no person has read a sample.
+
+| | BioASQ expert questions (250) | PubMedQA, real retrieval (500) | generated questions, test split (600) |
+|---|---|---|---|
+| v5, two seeds | 19-20 / 93-94 | 8-16 / 94 | 20 / 94 |
+| Qwen3-4B base (prompt written for it) | 60 / 99 | 66-68 / 100 | 60 / 99 |
+| Qwen4 35B-A3B, untuned | 21 / 92 | 15-16 / 93-94 | 24 / 93 |
+
+The range for v5 on PubMedQA spans two seeds and two labellings. The generated questions come from the same
+writer and retriever as v5's training rows, so that set is in-distribution for v5. Reports:
+`evaluation_results/v5/` and `evaluation_results/v5b/`.
+
+## v5 pipeline
+
+As run. GPU jobs ran on CSC Roihu (one GH200; `roihu_v5*.sh`, placeholder project `project_XXXXXXX`); the rest
+on a laptop with a local Elasticsearch index of PubMed abstract chunks (BM25) and hosted models through
+DeepInfra. Docstrings refer to design notes (`runs/v5/NOTES.md`) that are not published.
+
+- `scripts/data_prep/v5/`: retrieval and judging of training candidates (01-04, `judge.py`, `judge_api.py`);
+  sampling PubMed abstracts and writing questions from them (05-08; question writing used an unpublished tool,
+  `bio-evals`, with DeepSeek V4.1 Flash); the question corpus (09); judge comparison (10); training rows with
+  wording-matched yes/no and both retrieval views (11-12); surface-feature checks (13); tokenising (14); the v5b
+  variant and its audits (15-19).
+- `scripts/training/roihu_v3/`: `train_lora.py` and the v5 jobs (`roihu_v5.sh` train + generate,
+  `roihu_v5b.sh`, `roihu_v5_conf*.sh` first-token probabilities, `roihu_v5_bench.sh` benchmark generation).
+- `scripts/evaluation/v5/`: the BioASQ gate (01-02), PubMedQA real retrieval (03), the base-model confidence
+  threshold and its transfer test (04-05), blind reading and the v5b verdict (06-09), the off-the-shelf table
+  (10-12), readers from other model families (13-14), the frozen test sample (15-18), `select_epoch.py`.
+- `scripts/release/` and `hf_release/benchmark/`: building the benchmark package, its reference table and the
+  check of "No."-worded refusals; `rehydrate.py` and `score.py` are the scripts shipped with the dataset.
+
+## Earlier version: v4 (weights not released)
+
+v4 is the model the sections below describe. On 141 BioASQ expert questions its yes/no advantage did not carry
+over (it over-called "no"), so it was not released; v5 replaced it.
+
+### v4 results
 
 All generation greedy (vLLM, bf16). "Correct behaviour" means answering and citing the source when it
 is present and abstaining when it is not. "Balanced yes/no" is the mean of recall on gold "yes" and
@@ -57,7 +95,7 @@ distractor replaced by an abstract not seen in training: correct behaviour 99.8 
 
 The reports behind these numbers are in `evaluation_results/` (see Layout).
 
-## Limitations
+### v4 limitations
 
 1. **Over-answering under real retrieval.** When BM25 missed the source study, v4 answered 69% of the
    time. In a blind check of 30 such answers, 8 were supported by the retrieved chunks, 11 partly,
@@ -74,7 +112,7 @@ The reports behind these numbers are in `evaluation_results/` (see Layout).
    with them (the title gives the answer away).
 6. Abstracts only, English only, yes/no questions only. Not a medical device; not for clinical decisions.
 
-## Prompt format
+## Prompt format (v4 and v5)
 
 Use the layout the model was trained on; titles, metadata or other wording were not trained and change
 its behaviour. System prompt:
@@ -94,9 +132,9 @@ Documents:
 Question: <yes/no research question>
 ```
 
-Training used 3 to 6 documents per question, abstract text only.
+Training used 3 to 6 documents per question for v4, 3 to 5 for v5, abstract text only.
 
-## Pipeline
+## v4 pipeline
 
 These are the scripts that produced v4, as run. Training and generation ran as SLURM jobs on CSC
 Roihu (one GH200 GPU); data preparation, retrieval and scoring ran on a laptop. The job scripts
@@ -154,7 +192,9 @@ padding-free batches of up to 8,192 tokens, gradient accumulation 4, loss on ans
 scripts/data_prep/       data build (above)
 scripts/training/        LoRA training, merge, generation job
 scripts/evaluation/      held-out, perturbation, audit and real-retrieval evaluation
-scripts/deployment/      GGUF export
+scripts/deployment/      GGUF export (v4)
+scripts/release/         benchmark package build
+hf_release/benchmark/    rehydrate.py and score.py as shipped with the dataset
 evaluation_results/
   eval11k/               pre-registration
   eval11k_inputs/        test fingerprint and the fixed 1,000-question subset
@@ -163,6 +203,8 @@ evaluation_results/
   v4/answer_accuracy/    yes/no decision accuracy per condition
   v4/audit/              unseen distractors, expert labels, hard negatives, hand-audit labels
   v4/retrieval/          real-retrieval scores, blind judge items and labels
+  v5/                    BioASQ gate, off-the-shelf table, readers, frozen test sample (report.md files)
+  v5b/verdict/           the v5b decision
 ```
 
 Raw generations and per-row scores are not committed (large); the scripts regenerate them.
@@ -177,11 +219,16 @@ Raw generations and per-row scores are not committed (large); the scripts regene
   the source abstract was always D1, and answerable rows always had one more document. With the labels
   moved, v3 abstained on every question (20.0). It was never released.
 - **v4**: labels assigned after the shuffle, and document counts drawn independently of oracle
-  presence. It passes the perturbation checks above and is the released model.
+  presence. It passes the perturbation checks above, but on BioASQ expert questions the tuned base model beat
+  it on yes/no calls, so it was not released.
+- **v5**: real BM25 retrieval for every row, targets agreed by two judge models, written questions plus BioASQ
+  training questions, abstention rows where nothing settles the question. Released as an adapter.
+- **v5b**: added borderline rows labelled by two more judges; no measurable improvement, not released.
 
 ## License and data
 
-Code: Apache 2.0 (`LICENSE`). Training data: PubMedQA (MIT) and BioASQ Task B training data
+Code: Apache 2.0 (`LICENSE`). v5 training questions were written by DeepSeek V4.1 Flash from PubMed abstracts.
+Training data: PubMedQA (MIT, v1-v4) and BioASQ Task B training data
 (BioASQ-training14b, CC BY 2.5, obtained through BioASQ registration). Abstracts come from PubMed,
 courtesy of the U.S. National Library of Medicine. No training data is redistributed here; the
 evaluation item files contain question texts and short excerpts used for scoring.
@@ -191,7 +238,9 @@ If you use this work, please cite the datasets:
 - Jin Q, Dhingra B, Liu Z, Cohen W, Lu X. PubMedQA: A Dataset for Biomedical Research Question
   Answering. EMNLP-IJCNLP 2019.
 - Krithara A, Nentidis A, Bougiatiotis K, Paliouras G. BioASQ-QA: A manually curated corpus for
-  Biomedical Question Answering. bioRxiv 2022.12.14.520213; doi:10.1101/2022.12.14.520213.
+  Biomedical Question Answering. Scientific Data 10, 2023.
+- Tsatsaronis G, et al. An overview of the BIOASQ large-scale biomedical semantic indexing and question
+  answering competition. BMC Bioinformatics 16, 2015.
 
 This work uses data from BioASQ (http://bioasq.org/). RAFT method: Zhang T, et al. RAFT: Adapting
 Language Model to Domain Specific RAG. arXiv:2403.10131 (2024).

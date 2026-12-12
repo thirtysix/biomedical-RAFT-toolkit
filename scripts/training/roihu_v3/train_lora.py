@@ -53,6 +53,8 @@ ap.add_argument("--bench", default="4:0,8:0,16:0,16:1", help="check mode: bs:ckp
 ap.add_argument("--bench_steps", type=int, default=12)
 ap.add_argument("--log_every", type=int, default=10)
 ap.add_argument("--seed", type=int, default=42)
+ap.add_argument("--save_epochs", action="store_true",
+                help="save the adapter (adapter_e<k>) and the val loss after every pass over the data")
 a = ap.parse_args()
 
 out = Path(a.out)
@@ -112,6 +114,23 @@ def token_batches(lens, max_tokens, gen):
     if cur:
         batches.append(cur)
     return batches
+
+
+class EpochOrder:
+    """The micro-batches in a new order on every pass (their composition stays as first drawn, so the
+    number of micro-batches, and with it the step count, is fixed)."""
+
+    def __init__(self, batches, gen):
+        self.batches, self.gen, self.first = batches, gen, True
+
+    def __len__(self):
+        return len(self.batches)
+
+    def __iter__(self):
+        if self.first:  # pass 1 exactly as before this class existed
+            self.first = False
+            return iter(self.batches)
+        return iter([self.batches[i] for i in torch.randperm(len(self.batches), generator=self.gen).tolist()])
 
 
 def worst_batch(lens, max_tokens):
@@ -294,7 +313,7 @@ if a.max_tokens:
     del ids, lab, pos, s, c
     torch.cuda.empty_cache() if torch.cuda.is_available() else None
     print("preflight", json.dumps(stats["preflight"]), flush=True)
-    dl = DataLoader(ds, batch_sampler=batches, collate_fn=collate, num_workers=4, pin_memory=True)
+    dl = DataLoader(ds, batch_sampler=EpochOrder(batches, g), collate_fn=collate, num_workers=4, pin_memory=True)
 else:
     dl = DataLoader(ds, batch_size=a.bs, shuffle=True, generator=g, collate_fn=collate, num_workers=4,
                     drop_last=False, pin_memory=True)
@@ -313,6 +332,8 @@ step, micro, tok_seen = 0, 0, 0
 acc_s, acc_c = 0.0, 0
 log = []
 done = False
+epoch = 0
+stats["epochs_saved"] = []
 while not done:
     for ids, lab, pos in dl:
         ids, lab, pos = ids.to(dev, non_blocking=True), lab.to(dev, non_blocking=True), pos.to(dev, non_blocking=True)
@@ -343,6 +364,12 @@ while not done:
         if step >= steps:
             done = True
             break
+    epoch += 1
+    if a.save_epochs and epoch <= math.ceil(a.epochs):
+        m.save_pretrained(out / f"adapter_e{epoch}")
+        rec = {"epoch": epoch, "step": step, "val_loss": val_loss(m, val, a.bs) if val is not None else None}
+        stats["epochs_saved"].append(rec)
+        print("epoch saved", json.dumps(rec), flush=True)
 
 stats.update(train_minutes=round((time.time() - t_start) / 60, 1), tokens_seen=tok_seen, log=log)
 m.save_pretrained(out / "adapter")
