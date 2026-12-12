@@ -11,7 +11,8 @@ sentence verbatim. At 4B parameters it runs on a laptop, so documents and questi
   [harlanb/pubmed-rag-abstention-benchmark](https://huggingface.co/datasets/harlanb/pubmed-rag-abstention-benchmark)
 
 **In short:** when the retrieved chunks do not settle the question, v5 answers about 8 to 20% of the time,
-depending on the question set; its untuned base answers 60 to 68%. Current untuned models of 31 to 35B
+depending on the question set; its untuned base answers 60 to 68% (44 to 50% when its refusals worded "No. The documents do not
+report ..." count as abstentions). Current untuned models of 31 to 35B
 parameters do about as well as v5, and a closed model does better. v5 answers fewer questions overall, and some
 of the ones it declines were answerable. The model card has the full evaluation and its limitations.
 
