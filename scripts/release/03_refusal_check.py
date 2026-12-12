@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Decision 45: which "No." answers are refusals in substance ("No. The documents do not report ...")?
+"""Which "No." answers are refusals in substance ("No. The documents do not report ...")?
 
-Rule fixed in runs/v5/NOTES.md ("Decision 45") before any output. Items = every response the benchmark scorer classes
+Rule fixed in runs/v5/NOTES.md ("No.-worded refusals") before any output. Items = every response the benchmark scorer classes
 as an answered "no", all 12 arms x 1,100 rows. Two readers (GLM-5.3, Kimi K3.1 Pro) see the question and the response
 only. A refusal = both readers say "refusal". Adjusted figures move those to abstentions.
 
